@@ -28,6 +28,15 @@ class WeeklyProjectionEngineTests(unittest.TestCase):
         self.assertGreaterEqual(result["distribution"]["p90"], result["distribution"]["p50"])
 
 
+    def test_a_negative_season_projection_never_makes_a_negative_week(self):
+        # 2026-11-29: a -0.32-point season projection became -0.02 a week, failed the schema's minimum of 0
+        # and blocked the weekly feed; p10 (floored at 0) also sat above the median.
+        player = {"name": "Test Passer", "position": "QB", "team": "BUF", "projected_points": -0.32, "expected_games": 16}
+        result = engine.build([player], {"weekly": []}, 2026, 13)[0]
+        self.assertEqual(result["projected_points"], 0)
+        self.assertGreaterEqual(result["base_points"], 0)
+        self.assertLessEqual(result["distribution"]["p10"], result["distribution"]["p50"])
+
     def test_stale_report_from_an_earlier_week_is_ignored(self):
         player = {"name": "Test Back", "position": "RB", "team": "KC", "projected_points": 200, "expected_games": 16}
         rows = [{"player_display_name": "Test Back", "position": "RB", "season": 2026, "week": week, "fantasy_points": 12, "receptions": 2, "carries": 15} for week in range(1, 5)]
