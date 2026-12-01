@@ -28,7 +28,8 @@ jobs:
       - run: node tests/weekly-scorecard.test.js
 
   all-tabs-browser:
-    runs-on: ubuntu-latest
+    # Playwright 1.54.2 does not support Ubuntu 26.04 (ubuntu-latest). Unpin when Playwright is upgraded.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
