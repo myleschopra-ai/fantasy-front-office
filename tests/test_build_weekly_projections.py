@@ -1,10 +1,20 @@
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-import pyarrow as pa
-import pyarrow.parquet as parquet
+# pyarrow comes from requirements-data.txt. Locally a missing install skips this
+# module; in CI (CI is set, even to an empty value) a missing install must fail. Only
+# pyarrow itself being absent is skipped: a broken install (a missing transitive
+# dependency, a failing native extension) always surfaces.
+try:
+    import pyarrow as pa
+    import pyarrow.parquet as parquet
+except ModuleNotFoundError as error:
+    if "CI" in os.environ or error.name != "pyarrow":
+        raise
+    raise unittest.SkipTest("pyarrow is not installed (pip install -r requirements-data.txt)") from error
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
