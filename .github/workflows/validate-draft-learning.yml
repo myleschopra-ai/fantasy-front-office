@@ -84,7 +84,8 @@ jobs:
           node tests/draft-ui.test.js
 
   browser:
-    runs-on: ubuntu-latest
+    # Playwright 1.54.2 does not support Ubuntu 26.04 (ubuntu-latest). Unpin when Playwright is upgraded.
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
