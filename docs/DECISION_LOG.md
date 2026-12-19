@@ -2,6 +2,14 @@
 
 Deviations from `work-orders/2026-09-08-inseason-rebuild-prompt.md`, with the evidence behind each. Newest first.
 
+## 2026-11-29 — Weekly feed: no negative weekly points
+
+Source: the first weekly-feed run after #55 (run 46297688295). The depth-chart crash was gone; validation then stopped publishing because one row had `projected_points` −0.02, below the schema's minimum of 0.
+
+| # | Change | Why | Evidence and tests |
+| --- | --- | --- | --- |
+| 1 | `scripts/weekly_projection_engine.py` (protected): the blended weekly median is floored at 0, as the recent weekly points and `p10` already were. | A slightly negative season projection (−0.32 points over 16 games) became −0.02 a week. The schema rejects it, so the whole feed failed; `p10` (0) also sat above the median. Only players projected below zero change, and only to 0. | `tests/test_weekly_projection_engine.py` (protected) adds `test_a_negative_season_projection_never_makes_a_negative_week` (reproduces −0.02, now 0); 6 engine tests pass. |
+
 ## 2026-10-19 — Week 6 review: live decision feed, season model, scorecard
 
 Source: the Week 6 performance review (dashboard lineups trailed managers by 23.5 points per team-week through Week 5 because projections froze on Week 1 data).
