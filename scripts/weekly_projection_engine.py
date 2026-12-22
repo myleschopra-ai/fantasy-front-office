@@ -171,6 +171,7 @@ def build_player(
         baseline_weight *= max(policy["baseline_floor"], 1 - len(season_games) / decay_games)
     components = [item for item in ((season_baseline, baseline_weight), (recent_ppg, policy["recent_weight"]), (xfp, policy["xfp_weight"])) if item[0] is not None]
     median = sum(value_ * weight for value_, weight in components) / sum(weight for _, weight in components) if components else 0.0
+    median = max(0.0, median)   # weekly points are floored at 0, like the recent weeks and p10 (DECISION_LOG 2026-11-29)
     median *= 1 + role_delta * 0.35
     absent_weeks = recent_role_absence(player, season, week, indexes, history, snaps)
     role_absent = absent_weeks >= 2
