@@ -1,0 +1,2344 @@
+{
+  "generated_at": "2026-12-22T15:05:34.375852+00:00",
+  "season": 2026,
+  "source": "nflverse schedules (scripts/collectors/nflverse.py)",
+  "note": "Playoff-week relevance depends on each league's real playoff_week_start setting \u2014 not assumed here.",
+  "teams": {
+    "ARI": {
+      "bye_week": 14,
+      "schedule": {
+        "2": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "5": {
+          "opponent": "DET",
+          "home": true
+        },
+        "7": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "10": {
+          "opponent": "LA",
+          "home": true
+        },
+        "12": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "13": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "15": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "17": {
+          "opponent": "LV",
+          "home": true
+        },
+        "18": {
+          "opponent": "SF",
+          "home": true
+        },
+        "1": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "3": {
+          "opponent": "SF",
+          "home": false
+        },
+        "4": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "6": {
+          "opponent": "LA",
+          "home": false
+        },
+        "8": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "9": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "11": {
+          "opponent": "KC",
+          "home": false
+        },
+        "16": {
+          "opponent": "NO",
+          "home": false
+        }
+      }
+    },
+    "ATL": {
+      "bye_week": 11,
+      "schedule": {
+        "2": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "5": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "6": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "7": {
+          "opponent": "SF",
+          "home": true
+        },
+        "9": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "10": {
+          "opponent": "KC",
+          "home": true
+        },
+        "13": {
+          "opponent": "DET",
+          "home": true
+        },
+        "16": {
+          "opponent": "TB",
+          "home": true
+        },
+        "17": {
+          "opponent": "NO",
+          "home": true
+        },
+        "1": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "3": {
+          "opponent": "GB",
+          "home": false
+        },
+        "4": {
+          "opponent": "NO",
+          "home": false
+        },
+        "8": {
+          "opponent": "TB",
+          "home": false
+        },
+        "12": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "14": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "15": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "18": {
+          "opponent": "CAR",
+          "home": false
+        }
+      }
+    },
+    "BAL": {
+      "bye_week": 13,
+      "schedule": {
+        "2": {
+          "opponent": "NO",
+          "home": true
+        },
+        "4": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "7": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "9": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "10": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "14": {
+          "opponent": "TB",
+          "home": true
+        },
+        "16": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "18": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "1": {
+          "opponent": "IND",
+          "home": false
+        },
+        "3": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "5": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "6": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "8": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "11": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "12": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "15": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "17": {
+          "opponent": "CIN",
+          "home": false
+        }
+      }
+    },
+    "BUF": {
+      "bye_week": 7,
+      "schedule": {
+        "2": {
+          "opponent": "DET",
+          "home": true
+        },
+        "3": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "4": {
+          "opponent": "NE",
+          "home": true
+        },
+        "8": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "11": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "12": {
+          "opponent": "KC",
+          "home": true
+        },
+        "15": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "18": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "1": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "5": {
+          "opponent": "LA",
+          "home": false
+        },
+        "6": {
+          "opponent": "LV",
+          "home": false
+        },
+        "9": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "10": {
+          "opponent": "NYJ",
+          "home": false
+        },
+        "13": {
+          "opponent": "NE",
+          "home": false
+        },
+        "14": {
+          "opponent": "GB",
+          "home": false
+        },
+        "16": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "17": {
+          "opponent": "MIA",
+          "home": false
+        }
+      }
+    },
+    "CAR": {
+      "bye_week": 5,
+      "schedule": {
+        "1": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "4": {
+          "opponent": "DET",
+          "home": true
+        },
+        "7": {
+          "opponent": "TB",
+          "home": true
+        },
+        "9": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "11": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "14": {
+          "opponent": "NO",
+          "home": true
+        },
+        "15": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "17": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "18": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "2": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "3": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "6": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "8": {
+          "opponent": "GB",
+          "home": false
+        },
+        "10": {
+          "opponent": "NO",
+          "home": false
+        },
+        "12": {
+          "opponent": "TB",
+          "home": false
+        },
+        "13": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "16": {
+          "opponent": "PIT",
+          "home": false
+        }
+      }
+    },
+    "CHI": {
+      "bye_week": 10,
+      "schedule": {
+        "2": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "3": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "4": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "7": {
+          "opponent": "NE",
+          "home": true
+        },
+        "9": {
+          "opponent": "TB",
+          "home": true
+        },
+        "11": {
+          "opponent": "NO",
+          "home": true
+        },
+        "13": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "16": {
+          "opponent": "GB",
+          "home": true
+        },
+        "17": {
+          "opponent": "DET",
+          "home": true
+        },
+        "1": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "5": {
+          "opponent": "GB",
+          "home": false
+        },
+        "6": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "8": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "12": {
+          "opponent": "DET",
+          "home": false
+        },
+        "14": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "15": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "18": {
+          "opponent": "MIN",
+          "home": false
+        }
+      }
+    },
+    "CIN": {
+      "bye_week": 6,
+      "schedule": {
+        "1": {
+          "opponent": "TB",
+          "home": true
+        },
+        "4": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "8": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "10": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "12": {
+          "opponent": "NO",
+          "home": true
+        },
+        "14": {
+          "opponent": "KC",
+          "home": true
+        },
+        "17": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "18": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "2": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "3": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "5": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "7": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "9": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "11": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "13": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "15": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "16": {
+          "opponent": "IND",
+          "home": false
+        }
+      }
+    },
+    "CLE": {
+      "bye_week": 11,
+      "schedule": {
+        "3": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "4": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "6": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "10": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "12": {
+          "opponent": "LV",
+          "home": true
+        },
+        "13": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "14": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "17": {
+          "opponent": "IND",
+          "home": true
+        },
+        "1": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "2": {
+          "opponent": "TB",
+          "home": false
+        },
+        "5": {
+          "opponent": "NYJ",
+          "home": false
+        },
+        "7": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "8": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "9": {
+          "opponent": "NO",
+          "home": false
+        },
+        "15": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "16": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "18": {
+          "opponent": "CIN",
+          "home": false
+        }
+      }
+    },
+    "DAL": {
+      "bye_week": 14,
+      "schedule": {
+        "2": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "3": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "5": {
+          "opponent": "TB",
+          "home": true
+        },
+        "8": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "10": {
+          "opponent": "SF",
+          "home": true
+        },
+        "11": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "12": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "16": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "17": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "1": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "4": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "6": {
+          "opponent": "GB",
+          "home": false
+        },
+        "7": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "9": {
+          "opponent": "IND",
+          "home": false
+        },
+        "13": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "15": {
+          "opponent": "LA",
+          "home": false
+        },
+        "18": {
+          "opponent": "WAS",
+          "home": false
+        }
+      }
+    },
+    "DEN": {
+      "bye_week": 10,
+      "schedule": {
+        "2": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "3": {
+          "opponent": "LA",
+          "home": true
+        },
+        "6": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "8": {
+          "opponent": "KC",
+          "home": true
+        },
+        "11": {
+          "opponent": "LV",
+          "home": true
+        },
+        "13": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "16": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "18": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "1": {
+          "opponent": "KC",
+          "home": false
+        },
+        "4": {
+          "opponent": "SF",
+          "home": false
+        },
+        "5": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "7": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "9": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "12": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "14": {
+          "opponent": "NYJ",
+          "home": false
+        },
+        "15": {
+          "opponent": "LV",
+          "home": false
+        },
+        "17": {
+          "opponent": "NE",
+          "home": false
+        }
+      }
+    },
+    "DET": {
+      "bye_week": 6,
+      "schedule": {
+        "1": {
+          "opponent": "NO",
+          "home": true
+        },
+        "3": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "7": {
+          "opponent": "GB",
+          "home": true
+        },
+        "8": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "10": {
+          "opponent": "NE",
+          "home": true
+        },
+        "11": {
+          "opponent": "TB",
+          "home": true
+        },
+        "12": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "14": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "16": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "2": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "4": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "5": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "9": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "13": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "15": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "17": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "18": {
+          "opponent": "GB",
+          "home": false
+        }
+      }
+    },
+    "GB": {
+      "bye_week": 11,
+      "schedule": {
+        "3": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "5": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "6": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "8": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "10": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "14": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "15": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "17": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "18": {
+          "opponent": "DET",
+          "home": true
+        },
+        "1": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "2": {
+          "opponent": "NYJ",
+          "home": false
+        },
+        "4": {
+          "opponent": "TB",
+          "home": false
+        },
+        "7": {
+          "opponent": "DET",
+          "home": false
+        },
+        "9": {
+          "opponent": "NE",
+          "home": false
+        },
+        "12": {
+          "opponent": "LA",
+          "home": false
+        },
+        "13": {
+          "opponent": "NO",
+          "home": false
+        },
+        "16": {
+          "opponent": "CHI",
+          "home": false
+        }
+      }
+    },
+    "HOU": {
+      "bye_week": 8,
+      "schedule": {
+        "1": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "2": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "4": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "7": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "11": {
+          "opponent": "IND",
+          "home": true
+        },
+        "12": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "15": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "18": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "3": {
+          "opponent": "IND",
+          "home": false
+        },
+        "5": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "6": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "9": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "10": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "13": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "14": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "16": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "17": {
+          "opponent": "GB",
+          "home": false
+        }
+      }
+    },
+    "IND": {
+      "bye_week": 13,
+      "schedule": {
+        "1": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "3": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "6": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "9": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "10": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "12": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "16": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "18": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "2": {
+          "opponent": "KC",
+          "home": false
+        },
+        "4": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "5": {
+          "opponent": "PIT",
+          "home": false
+        },
+        "7": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "8": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "11": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "14": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "15": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "17": {
+          "opponent": "CLE",
+          "home": false
+        }
+      }
+    },
+    "JAX": {
+      "bye_week": 7,
+      "schedule": {
+        "1": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "3": {
+          "opponent": "NE",
+          "home": true
+        },
+        "5": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "6": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "8": {
+          "opponent": "IND",
+          "home": true
+        },
+        "12": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "14": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "17": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "2": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "4": {
+          "opponent": "CIN",
+          "home": false
+        },
+        "9": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "10": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "11": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "13": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "15": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "16": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "18": {
+          "opponent": "IND",
+          "home": false
+        }
+      }
+    },
+    "KC": {
+      "bye_week": 5,
+      "schedule": {
+        "1": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "2": {
+          "opponent": "IND",
+          "home": true
+        },
+        "6": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "9": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "11": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "15": {
+          "opponent": "NE",
+          "home": true
+        },
+        "16": {
+          "opponent": "SF",
+          "home": true
+        },
+        "18": {
+          "opponent": "LV",
+          "home": true
+        },
+        "3": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "4": {
+          "opponent": "LV",
+          "home": false
+        },
+        "7": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "8": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "10": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "12": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "13": {
+          "opponent": "LA",
+          "home": false
+        },
+        "14": {
+          "opponent": "CIN",
+          "home": false
+        },
+        "17": {
+          "opponent": "LAC",
+          "home": false
+        }
+      }
+    },
+    "LA": {
+      "bye_week": 11,
+      "schedule": {
+        "1": {
+          "opponent": "SF",
+          "home": true
+        },
+        "2": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "5": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "6": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "8": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "12": {
+          "opponent": "GB",
+          "home": true
+        },
+        "13": {
+          "opponent": "KC",
+          "home": true
+        },
+        "15": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "18": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "3": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "4": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "7": {
+          "opponent": "LV",
+          "home": false
+        },
+        "9": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "10": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "14": {
+          "opponent": "SF",
+          "home": false
+        },
+        "16": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "17": {
+          "opponent": "TB",
+          "home": false
+        }
+      }
+    },
+    "LAC": {
+      "bye_week": 7,
+      "schedule": {
+        "1": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "2": {
+          "opponent": "LV",
+          "home": true
+        },
+        "5": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "9": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "11": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "12": {
+          "opponent": "NE",
+          "home": true
+        },
+        "15": {
+          "opponent": "SF",
+          "home": true
+        },
+        "17": {
+          "opponent": "KC",
+          "home": true
+        },
+        "3": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "4": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "6": {
+          "opponent": "KC",
+          "home": false
+        },
+        "8": {
+          "opponent": "LA",
+          "home": false
+        },
+        "10": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "13": {
+          "opponent": "TB",
+          "home": false
+        },
+        "14": {
+          "opponent": "LV",
+          "home": false
+        },
+        "16": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "18": {
+          "opponent": "DEN",
+          "home": false
+        }
+      }
+    },
+    "LV": {
+      "bye_week": 13,
+      "schedule": {
+        "1": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "4": {
+          "opponent": "KC",
+          "home": true
+        },
+        "6": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "7": {
+          "opponent": "LA",
+          "home": true
+        },
+        "10": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "14": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "15": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "16": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "2": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "3": {
+          "opponent": "NO",
+          "home": false
+        },
+        "5": {
+          "opponent": "NE",
+          "home": false
+        },
+        "8": {
+          "opponent": "NYJ",
+          "home": false
+        },
+        "9": {
+          "opponent": "SF",
+          "home": false
+        },
+        "11": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "12": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "17": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "18": {
+          "opponent": "KC",
+          "home": false
+        }
+      }
+    },
+    "MIA": {
+      "bye_week": 6,
+      "schedule": {
+        "3": {
+          "opponent": "KC",
+          "home": true
+        },
+        "5": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "8": {
+          "opponent": "NE",
+          "home": true
+        },
+        "9": {
+          "opponent": "DET",
+          "home": true
+        },
+        "12": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "14": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "16": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "17": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "1": {
+          "opponent": "LV",
+          "home": false
+        },
+        "2": {
+          "opponent": "SF",
+          "home": false
+        },
+        "4": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "7": {
+          "opponent": "NYJ",
+          "home": false
+        },
+        "10": {
+          "opponent": "IND",
+          "home": false
+        },
+        "11": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "13": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "15": {
+          "opponent": "GB",
+          "home": false
+        },
+        "18": {
+          "opponent": "NE",
+          "home": false
+        }
+      }
+    },
+    "MIN": {
+      "bye_week": 6,
+      "schedule": {
+        "1": {
+          "opponent": "GB",
+          "home": true
+        },
+        "4": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "7": {
+          "opponent": "IND",
+          "home": true
+        },
+        "9": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "12": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "13": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "15": {
+          "opponent": "DET",
+          "home": true
+        },
+        "16": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "18": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "2": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "3": {
+          "opponent": "TB",
+          "home": false
+        },
+        "5": {
+          "opponent": "NO",
+          "home": false
+        },
+        "8": {
+          "opponent": "DET",
+          "home": false
+        },
+        "10": {
+          "opponent": "GB",
+          "home": false
+        },
+        "11": {
+          "opponent": "SF",
+          "home": false
+        },
+        "14": {
+          "opponent": "NE",
+          "home": false
+        },
+        "17": {
+          "opponent": "NYJ",
+          "home": false
+        }
+      }
+    },
+    "NE": {
+      "bye_week": 11,
+      "schedule": {
+        "2": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "5": {
+          "opponent": "LV",
+          "home": true
+        },
+        "6": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "9": {
+          "opponent": "GB",
+          "home": true
+        },
+        "13": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "14": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "17": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "18": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "1": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "3": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "4": {
+          "opponent": "BUF",
+          "home": false
+        },
+        "7": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "8": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "10": {
+          "opponent": "DET",
+          "home": false
+        },
+        "12": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "15": {
+          "opponent": "KC",
+          "home": false
+        },
+        "16": {
+          "opponent": "NYJ",
+          "home": false
+        }
+      }
+    },
+    "NO": {
+      "bye_week": 8,
+      "schedule": {
+        "3": {
+          "opponent": "LV",
+          "home": true
+        },
+        "4": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "5": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "7": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "9": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "10": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "13": {
+          "opponent": "GB",
+          "home": true
+        },
+        "16": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "18": {
+          "opponent": "TB",
+          "home": true
+        },
+        "1": {
+          "opponent": "DET",
+          "home": false
+        },
+        "2": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "6": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "11": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "12": {
+          "opponent": "CIN",
+          "home": false
+        },
+        "14": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "15": {
+          "opponent": "TB",
+          "home": false
+        },
+        "17": {
+          "opponent": "ATL",
+          "home": false
+        }
+      }
+    },
+    "NYG": {
+      "bye_week": 8,
+      "schedule": {
+        "1": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "3": {
+          "opponent": "TEN",
+          "home": true
+        },
+        "4": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "6": {
+          "opponent": "NO",
+          "home": true
+        },
+        "10": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "11": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "13": {
+          "opponent": "SF",
+          "home": true
+        },
+        "15": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "18": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "2": {
+          "opponent": "LA",
+          "home": false
+        },
+        "5": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "7": {
+          "opponent": "HOU",
+          "home": false
+        },
+        "9": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "12": {
+          "opponent": "IND",
+          "home": false
+        },
+        "14": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "16": {
+          "opponent": "DET",
+          "home": false
+        },
+        "17": {
+          "opponent": "DAL",
+          "home": false
+        }
+      }
+    },
+    "NYJ": {
+      "bye_week": 13,
+      "schedule": {
+        "2": {
+          "opponent": "GB",
+          "home": true
+        },
+        "5": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "7": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "8": {
+          "opponent": "LV",
+          "home": true
+        },
+        "10": {
+          "opponent": "BUF",
+          "home": true
+        },
+        "14": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "16": {
+          "opponent": "NE",
+          "home": true
+        },
+        "17": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "1": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "3": {
+          "opponent": "DET",
+          "home": false
+        },
+        "4": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "6": {
+          "opponent": "NE",
+          "home": false
+        },
+        "9": {
+          "opponent": "KC",
+          "home": false
+        },
+        "11": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "12": {
+          "opponent": "MIA",
+          "home": false
+        },
+        "15": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "18": {
+          "opponent": "BUF",
+          "home": false
+        }
+      }
+    },
+    "PHI": {
+      "bye_week": 10,
+      "schedule": {
+        "1": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "4": {
+          "opponent": "LA",
+          "home": true
+        },
+        "6": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "7": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "9": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "11": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "14": {
+          "opponent": "IND",
+          "home": true
+        },
+        "15": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "16": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "2": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "3": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "5": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "8": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "12": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "13": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "17": {
+          "opponent": "SF",
+          "home": false
+        },
+        "18": {
+          "opponent": "NYG",
+          "home": false
+        }
+      }
+    },
+    "PIT": {
+      "bye_week": 9,
+      "schedule": {
+        "1": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "3": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "5": {
+          "opponent": "IND",
+          "home": true
+        },
+        "8": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "12": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "13": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "15": {
+          "opponent": "BAL",
+          "home": true
+        },
+        "16": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "2": {
+          "opponent": "NE",
+          "home": false
+        },
+        "4": {
+          "opponent": "CLE",
+          "home": false
+        },
+        "6": {
+          "opponent": "TB",
+          "home": false
+        },
+        "7": {
+          "opponent": "NO",
+          "home": false
+        },
+        "10": {
+          "opponent": "CIN",
+          "home": false
+        },
+        "11": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "14": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "17": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "18": {
+          "opponent": "BAL",
+          "home": false
+        }
+      }
+    },
+    "SEA": {
+      "bye_week": 11,
+      "schedule": {
+        "1": {
+          "opponent": "NE",
+          "home": true
+        },
+        "4": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "5": {
+          "opponent": "SF",
+          "home": true
+        },
+        "7": {
+          "opponent": "KC",
+          "home": true
+        },
+        "8": {
+          "opponent": "CHI",
+          "home": true
+        },
+        "9": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "13": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "14": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "16": {
+          "opponent": "LA",
+          "home": true
+        },
+        "2": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "3": {
+          "opponent": "WAS",
+          "home": false
+        },
+        "6": {
+          "opponent": "DEN",
+          "home": false
+        },
+        "10": {
+          "opponent": "LV",
+          "home": false
+        },
+        "12": {
+          "opponent": "SF",
+          "home": false
+        },
+        "15": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "17": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "18": {
+          "opponent": "LA",
+          "home": false
+        }
+      }
+    },
+    "SF": {
+      "bye_week": 8,
+      "schedule": {
+        "2": {
+          "opponent": "MIA",
+          "home": true
+        },
+        "3": {
+          "opponent": "ARI",
+          "home": true
+        },
+        "4": {
+          "opponent": "DEN",
+          "home": true
+        },
+        "6": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "9": {
+          "opponent": "LV",
+          "home": true
+        },
+        "11": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "12": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "14": {
+          "opponent": "LA",
+          "home": true
+        },
+        "17": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "1": {
+          "opponent": "LA",
+          "home": false
+        },
+        "5": {
+          "opponent": "SEA",
+          "home": false
+        },
+        "7": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "10": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "13": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "15": {
+          "opponent": "LAC",
+          "home": false
+        },
+        "16": {
+          "opponent": "KC",
+          "home": false
+        },
+        "18": {
+          "opponent": "ARI",
+          "home": false
+        }
+      }
+    },
+    "TB": {
+      "bye_week": 10,
+      "schedule": {
+        "2": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "3": {
+          "opponent": "MIN",
+          "home": true
+        },
+        "4": {
+          "opponent": "GB",
+          "home": true
+        },
+        "6": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "8": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "12": {
+          "opponent": "CAR",
+          "home": true
+        },
+        "13": {
+          "opponent": "LAC",
+          "home": true
+        },
+        "15": {
+          "opponent": "NO",
+          "home": true
+        },
+        "17": {
+          "opponent": "LA",
+          "home": true
+        },
+        "1": {
+          "opponent": "CIN",
+          "home": false
+        },
+        "5": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "7": {
+          "opponent": "CAR",
+          "home": false
+        },
+        "9": {
+          "opponent": "CHI",
+          "home": false
+        },
+        "11": {
+          "opponent": "DET",
+          "home": false
+        },
+        "14": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "16": {
+          "opponent": "ATL",
+          "home": false
+        },
+        "18": {
+          "opponent": "NO",
+          "home": false
+        }
+      }
+    },
+    "TEN": {
+      "bye_week": 9,
+      "schedule": {
+        "1": {
+          "opponent": "NYJ",
+          "home": true
+        },
+        "2": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "5": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "7": {
+          "opponent": "CLE",
+          "home": true
+        },
+        "10": {
+          "opponent": "JAX",
+          "home": true
+        },
+        "13": {
+          "opponent": "WAS",
+          "home": true
+        },
+        "15": {
+          "opponent": "IND",
+          "home": true
+        },
+        "17": {
+          "opponent": "PIT",
+          "home": true
+        },
+        "3": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "4": {
+          "opponent": "BAL",
+          "home": false
+        },
+        "6": {
+          "opponent": "IND",
+          "home": false
+        },
+        "8": {
+          "opponent": "CIN",
+          "home": false
+        },
+        "11": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "12": {
+          "opponent": "JAX",
+          "home": false
+        },
+        "14": {
+          "opponent": "DET",
+          "home": false
+        },
+        "16": {
+          "opponent": "LV",
+          "home": false
+        },
+        "18": {
+          "opponent": "HOU",
+          "home": false
+        }
+      }
+    },
+    "WAS": {
+      "bye_week": 7,
+      "schedule": {
+        "3": {
+          "opponent": "SEA",
+          "home": true
+        },
+        "4": {
+          "opponent": "IND",
+          "home": true
+        },
+        "5": {
+          "opponent": "NYG",
+          "home": true
+        },
+        "8": {
+          "opponent": "PHI",
+          "home": true
+        },
+        "9": {
+          "opponent": "LA",
+          "home": true
+        },
+        "11": {
+          "opponent": "CIN",
+          "home": true
+        },
+        "14": {
+          "opponent": "HOU",
+          "home": true
+        },
+        "15": {
+          "opponent": "ATL",
+          "home": true
+        },
+        "18": {
+          "opponent": "DAL",
+          "home": true
+        },
+        "1": {
+          "opponent": "PHI",
+          "home": false
+        },
+        "2": {
+          "opponent": "DAL",
+          "home": false
+        },
+        "6": {
+          "opponent": "SF",
+          "home": false
+        },
+        "10": {
+          "opponent": "NYG",
+          "home": false
+        },
+        "12": {
+          "opponent": "ARI",
+          "home": false
+        },
+        "13": {
+          "opponent": "TEN",
+          "home": false
+        },
+        "16": {
+          "opponent": "MIN",
+          "home": false
+        },
+        "17": {
+          "opponent": "JAX",
+          "home": false
+        }
+      }
+    }
+  }
+}
