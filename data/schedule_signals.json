@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:05:34.375852+00:00",
+  "generated_at": "2026-12-22T16:57:58.313681+00:00",
   "season": 2026,
   "source": "nflverse schedules (scripts/collectors/nflverse.py)",
   "note": "Playoff-week relevance depends on each league's real playoff_week_start setting \u2014 not assumed here.",
