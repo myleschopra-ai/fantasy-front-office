@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T16:37:54Z",
+  "generated_at": "2026-12-26T19:29:05Z",
   "projection_scope": "weekly",
   "season": 2026,
   "week": 16,
@@ -79,16 +79,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 17.51,
+      "projected_points": 0.36,
       "base_points": 17.88,
       "ros_points": 17.88,
       "distribution": {
-        "p10": 10.02,
-        "p50": 17.51,
-        "p90": 24.99
+        "p10": 0,
+        "p50": 0.36,
+        "p90": 7.85
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -109,9 +109,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 89,
+        "score": 93,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -684,16 +684,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 12.93,
+      "projected_points": 10.51,
       "base_points": 13.21,
       "ros_points": 13.21,
       "distribution": {
-        "p10": 4.69,
-        "p50": 12.93,
-        "p90": 21.18
+        "p10": 2.26,
+        "p50": 10.51,
+        "p90": 18.75
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -714,9 +714,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 83,
+        "score": 88,
         "label": "HIGH",
-        "feature_coverage": 67
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -849,16 +849,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 13.17,
+      "projected_points": 0.27,
       "base_points": 13.45,
       "ros_points": 13.45,
       "distribution": {
-        "p10": 3.59,
-        "p50": 13.17,
-        "p90": 22.75
+        "p10": 0,
+        "p50": 0.27,
+        "p90": 9.85
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -879,9 +879,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 89,
+        "score": 93,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -1616,19 +1616,19 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 0.0,
+      "projected_points": 9.19,
       "base_points": 10.18,
-      "ros_points": 0.0,
+      "ros_points": 10.18,
       "distribution": {
-        "p10": 0,
-        "p50": 0.0,
-        "p90": 7.75
+        "p10": 1.44,
+        "p50": 9.19,
+        "p90": 16.94
       },
-      "availability_probability": 0.0,
+      "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 4,
-      "roster_status": "RES",
-      "unavailable_reason": "ROSTER_RES",
+      "roster_status": "ACT",
+      "unavailable_reason": null,
       "bye": false,
       "opponent": "NO",
       "home": false,
@@ -2384,16 +2384,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 16.5,
+      "projected_points": 0.34,
       "base_points": 18.29,
       "ros_points": 18.29,
       "distribution": {
-        "p10": 1.87,
-        "p50": 16.5,
-        "p90": 31.13
+        "p10": 0,
+        "p50": 0.34,
+        "p90": 14.97
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -2414,9 +2414,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 89,
+        "score": 93,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -2556,7 +2556,7 @@
         "p90": 13.36
       },
       "availability_probability": 0.0,
-      "injury_status": null,
+      "injury_status": "Out",
       "depth_chart_order": 6,
       "roster_status": "RES",
       "unavailable_reason": "ROSTER_RES",
@@ -2577,9 +2577,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -2602,16 +2602,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 17.54,
+      "projected_points": 0.37,
       "base_points": 17.92,
       "ros_points": 17.92,
       "distribution": {
-        "p10": 7.69,
-        "p50": 17.54,
-        "p90": 27.39
+        "p10": 0,
+        "p50": 0.37,
+        "p90": 10.21
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -2632,9 +2632,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -3366,16 +3366,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 10.0,
+      "projected_points": 0.21,
       "base_points": 10.22,
       "ros_points": 10.22,
       "distribution": {
-        "p10": 1.56,
-        "p50": 10.0,
-        "p90": 18.45
+        "p10": 0,
+        "p50": 0.21,
+        "p90": 8.65
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -3396,9 +3396,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -3531,16 +3531,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 14.58,
+      "projected_points": 11.84,
       "base_points": 14.89,
       "ros_points": 14.89,
       "distribution": {
-        "p10": 0.55,
-        "p50": 14.58,
-        "p90": 28.61
+        "p10": 0,
+        "p50": 11.84,
+        "p90": 25.88
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -3561,9 +3561,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -3594,7 +3594,7 @@
         "p90": 4.69
       },
       "availability_probability": 0.0,
-      "injury_status": null,
+      "injury_status": "Out",
       "depth_chart_order": 4,
       "roster_status": "RES",
       "unavailable_reason": "ROSTER_RES",
@@ -3615,9 +3615,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 85,
+        "score": 89,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -3858,16 +3858,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 13.93,
+      "projected_points": 0.29,
       "base_points": 14.22,
       "ros_points": 14.22,
       "distribution": {
-        "p10": 3.19,
-        "p50": 13.93,
-        "p90": 24.67
+        "p10": 0,
+        "p50": 0.29,
+        "p90": 11.03
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -3888,9 +3888,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 79,
-        "label": "MODERATE",
-        "feature_coverage": 83
+        "score": 83,
+        "label": "HIGH",
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -5473,16 +5473,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 1.71,
+      "projected_points": 0.04,
       "base_points": 1.89,
       "ros_points": 1.89,
       "distribution": {
         "p10": 0,
-        "p50": 1.71,
-        "p90": 5.8
+        "p50": 0.04,
+        "p90": 4.13
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -5503,9 +5503,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 85,
+        "score": 89,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -6585,16 +6585,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 5.17,
+      "projected_points": 4.2,
       "base_points": 5.73,
       "ros_points": 5.73,
       "distribution": {
-        "p10": 1.15,
-        "p50": 5.17,
-        "p90": 9.19
+        "p10": 0.18,
+        "p50": 4.2,
+        "p90": 8.22
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -6615,9 +6615,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 87,
+        "score": 91,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -8677,16 +8677,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 10.28,
+      "projected_points": 0.21,
       "base_points": 10.7,
       "ros_points": 10.7,
       "distribution": {
-        "p10": 1.86,
-        "p50": 10.28,
-        "p90": 18.69
+        "p10": 0,
+        "p50": 0.21,
+        "p90": 8.63
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 2,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -8707,9 +8707,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -8732,16 +8732,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 7.21,
+      "projected_points": 5.86,
       "base_points": 7.37,
       "ros_points": 7.37,
       "distribution": {
-        "p10": 2.76,
-        "p50": 7.21,
-        "p90": 11.67
+        "p10": 1.41,
+        "p50": 5.86,
+        "p90": 10.32
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -8762,9 +8762,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -9325,16 +9325,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 8.94,
+      "projected_points": 7.26,
       "base_points": 9.31,
       "ros_points": 9.31,
       "distribution": {
         "p10": 0,
-        "p50": 8.94,
-        "p90": 18.69
+        "p50": 7.26,
+        "p90": 17.01
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 2,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -9355,9 +9355,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 87,
+        "score": 91,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -9651,16 +9651,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 2.39,
+      "projected_points": 1.94,
       "base_points": 2.44,
       "ros_points": 2.44,
       "distribution": {
-        "p10": 2.39,
-        "p50": 2.39,
-        "p90": 2.39
+        "p10": 1.94,
+        "p50": 1.94,
+        "p90": 1.94
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -9681,9 +9681,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 81,
+        "score": 84,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -10245,16 +10245,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 5.62,
+      "projected_points": 4.57,
       "base_points": 5.74,
       "ros_points": 5.74,
       "distribution": {
-        "p10": 1.75,
-        "p50": 5.62,
-        "p90": 9.49
+        "p10": 0.69,
+        "p50": 4.57,
+        "p90": 8.44
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -10275,9 +10275,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -10892,16 +10892,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 16.45,
+      "projected_points": 0.34,
       "base_points": 16.8,
       "ros_points": 16.8,
       "distribution": {
-        "p10": 7.22,
-        "p50": 16.45,
-        "p90": 25.69
+        "p10": 0,
+        "p50": 0.34,
+        "p90": 9.58
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -10922,9 +10922,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 84,
+        "score": 88,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -11103,16 +11103,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 1.59,
+      "projected_points": 0.03,
       "base_points": 1.76,
       "ros_points": 1.76,
       "distribution": {
-        "p10": 0.59,
-        "p50": 1.59,
-        "p90": 2.6
+        "p10": 0,
+        "p50": 0.03,
+        "p90": 1.04
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -11133,9 +11133,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 85,
+        "score": 89,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -12551,18 +12551,18 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 12.49,
+      "projected_points": 0.26,
       "base_points": 12.76,
       "ros_points": 12.76,
       "distribution": {
-        "p10": 3.66,
-        "p50": 12.49,
-        "p90": 21.33
+        "p10": 0,
+        "p50": 0.26,
+        "p90": 9.1
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "LAR",
@@ -12581,9 +12581,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -14285,7 +14285,7 @@
       "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 5,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "DEN",
@@ -15676,16 +15676,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "draft_board",
-      "projected_points": 5.67,
+      "projected_points": 0.12,
       "base_points": 5.91,
       "ros_points": 5.91,
       "distribution": {
-        "p10": 0.05,
-        "p50": 5.67,
-        "p90": 11.3
+        "p10": 0,
+        "p50": 0.12,
+        "p90": 5.74
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 2,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -15706,9 +15706,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 88,
+        "score": 92,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -16227,7 +16227,7 @@
         "p90": 0.0
       },
       "availability_probability": 0.0,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "depth_chart_order": 4,
       "roster_status": "RES",
       "unavailable_reason": "ROSTER_RES",
@@ -16248,9 +16248,9 @@
         "baseline_weight": 0.5
       },
       "data_confidence": {
-        "score": 87,
+        "score": 91,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -16757,7 +16757,7 @@
         "p90": 1.35
       },
       "availability_probability": 0.0,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "depth_chart_order": 5,
       "roster_status": "RES",
       "unavailable_reason": "ROSTER_RES",
@@ -16778,9 +16778,9 @@
         "baseline_weight": 0.25
       },
       "data_confidence": {
-        "score": 85,
+        "score": 89,
         "label": "HIGH",
-        "feature_coverage": 83
+        "feature_coverage": 100
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -16868,7 +16868,7 @@
       "availability_probability": 0.02,
       "injury_status": "Out",
       "depth_chart_order": 2,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "HOU",
@@ -16922,7 +16922,7 @@
       "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 3,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "CHI",
@@ -17522,7 +17522,7 @@
       "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 3,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "GB",
@@ -18114,16 +18114,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 6.46,
+      "projected_points": 1.68,
       "base_points": 6.73,
       "ros_points": 6.73,
       "distribution": {
         "p10": 0,
-        "p50": 6.46,
-        "p90": 14.24
+        "p50": 1.68,
+        "p90": 9.46
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.25,
+      "injury_status": "Doubtful",
       "depth_chart_order": 2,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -18144,9 +18144,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -20569,16 +20569,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 7.85,
+      "projected_points": 0.16,
       "base_points": 8.7,
       "ros_points": 8.7,
       "distribution": {
         "p10": 0,
-        "p50": 7.85,
-        "p90": 15.8
+        "p50": 0.16,
+        "p90": 8.12
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -20599,9 +20599,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -21395,7 +21395,7 @@
         "p90": 5.71
       },
       "availability_probability": 0.0,
-      "injury_status": null,
+      "injury_status": "Out",
       "depth_chart_order": 5,
       "roster_status": "RES",
       "unavailable_reason": "ROSTER_RES",
@@ -21416,9 +21416,9 @@
         "baseline_weight": 0.312
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -22432,7 +22432,7 @@
       "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 3,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "GB",
@@ -22639,16 +22639,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 1.51,
+      "projected_points": 0.03,
       "base_points": 1.54,
       "ros_points": 1.54,
       "distribution": {
-        "p10": 0.2,
-        "p50": 1.51,
-        "p90": 2.82
+        "p10": 0,
+        "p50": 0.03,
+        "p90": 1.34
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -22669,9 +22669,9 @@
         "baseline_weight": 0.25
       },
       "data_confidence": {
-        "score": 71,
+        "score": 76,
         "label": "MODERATE",
-        "feature_coverage": 50
+        "feature_coverage": 67
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -23189,16 +23189,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 0.97,
+      "projected_points": 0.02,
       "base_points": 1.08,
       "ros_points": 1.08,
       "distribution": {
-        "p10": 0.31,
-        "p50": 0.97,
-        "p90": 1.64
+        "p10": 0,
+        "p50": 0.02,
+        "p90": 0.68
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 5,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -23219,9 +23219,9 @@
         "baseline_weight": 0.312
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -25934,7 +25934,7 @@
       "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 4,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "HOU",
@@ -26150,7 +26150,7 @@
         "p90": 2.93
       },
       "availability_probability": 0.0,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "depth_chart_order": 2,
       "roster_status": "RES",
       "unavailable_reason": "ROSTER_RES",
@@ -26171,9 +26171,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -26257,10 +26257,10 @@
         "p50": 0.0,
         "p90": 0.0
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 5,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "LAR",
@@ -26279,9 +26279,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -27883,16 +27883,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 4.47,
+      "projected_points": 0.09,
       "base_points": 4.95,
       "ros_points": 4.95,
       "distribution": {
         "p10": 0,
-        "p50": 4.47,
-        "p90": 9.43
+        "p50": 0.09,
+        "p90": 5.05
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -27913,9 +27913,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -28157,16 +28157,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 3.37,
+      "projected_points": 2.74,
       "base_points": 3.74,
       "ros_points": 3.74,
       "distribution": {
         "p10": 0,
-        "p50": 3.37,
-        "p90": 8.57
+        "p50": 2.74,
+        "p90": 7.94
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 3,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -28187,9 +28187,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -28826,8 +28826,8 @@
       "availability_probability": 0.0,
       "injury_status": null,
       "depth_chart_order": 5,
-      "roster_status": "CUT",
-      "unavailable_reason": "ROSTER_CUT",
+      "roster_status": "TRD",
+      "unavailable_reason": "ROSTER_TRD",
       "bye": false,
       "opponent": "CIN",
       "home": true,
@@ -29196,16 +29196,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 10.92,
+      "projected_points": 8.87,
       "base_points": 11.15,
       "ros_points": 11.15,
       "distribution": {
-        "p10": 1.07,
-        "p50": 10.92,
-        "p90": 20.77
+        "p10": 0,
+        "p50": 8.87,
+        "p90": 18.72
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -29226,9 +29226,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -31431,7 +31431,7 @@
       "availability_probability": 0.78,
       "injury_status": "Questionable",
       "depth_chart_order": 4,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "PHI",
@@ -31968,19 +31968,19 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 0.0,
+      "projected_points": 0.42,
       "base_points": 0.47,
-      "ros_points": 0.0,
+      "ros_points": 0.47,
       "distribution": {
         "p10": 0,
-        "p50": 0.0,
-        "p90": 3.84
+        "p50": 0.42,
+        "p90": 4.26
       },
-      "availability_probability": 0.0,
+      "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 5,
-      "roster_status": "DEV",
-      "unavailable_reason": "ROSTER_DEV",
+      "roster_status": "ACT",
+      "unavailable_reason": null,
       "bye": false,
       "opponent": "IND",
       "home": false,
@@ -32076,19 +32076,19 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 0.0,
+      "projected_points": 1.07,
       "base_points": 1.18,
-      "ros_points": 0.0,
+      "ros_points": 1.18,
       "distribution": {
         "p10": 0,
-        "p50": 0.0,
-        "p90": 3.84
+        "p50": 1.07,
+        "p90": 4.91
       },
-      "availability_probability": 0.0,
+      "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 6,
-      "roster_status": "DEV",
-      "unavailable_reason": "ROSTER_DEV",
+      "roster_status": "ACT",
+      "unavailable_reason": null,
       "bye": false,
       "opponent": "HOU",
       "home": true,
@@ -33273,16 +33273,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 5.28,
+      "projected_points": 0.11,
       "base_points": 5.5,
       "ros_points": 5.5,
       "distribution": {
         "p10": 0,
-        "p50": 5.28,
-        "p90": 15.51
+        "p50": 0.11,
+        "p90": 10.34
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 2,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -33303,9 +33303,9 @@
         "baseline_weight": 0.312
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -35180,7 +35180,7 @@
       "availability_probability": 0.02,
       "injury_status": "Out",
       "depth_chart_order": 3,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "HOU",
@@ -36879,18 +36879,18 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 2.61,
+      "projected_points": 0.05,
       "base_points": 2.89,
       "ros_points": 2.89,
       "distribution": {
         "p10": 0,
-        "p50": 2.61,
-        "p90": 6.49
+        "p50": 0.05,
+        "p90": 3.94
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 4,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "DEN",
@@ -36909,9 +36909,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -37831,16 +37831,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 0.58,
+      "projected_points": 0.47,
       "base_points": 0.65,
       "ros_points": 0.65,
       "distribution": {
-        "p10": 0.06,
-        "p50": 0.58,
-        "p90": 1.1
+        "p10": 0,
+        "p50": 0.47,
+        "p90": 0.99
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 4,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -37861,9 +37861,9 @@
         "baseline_weight": 0.312
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -38268,7 +38268,7 @@
       "availability_probability": 0.96,
       "injury_status": null,
       "depth_chart_order": 5,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "SEA",
@@ -38896,16 +38896,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 1.93,
+      "projected_points": 1.57,
       "base_points": 1.97,
       "ros_points": 1.97,
       "distribution": {
         "p10": 0,
-        "p50": 1.93,
-        "p90": 3.99
+        "p50": 1.57,
+        "p90": 3.62
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 1,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -38926,9 +38926,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -39267,16 +39267,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 0.99,
+      "projected_points": 0.02,
       "base_points": 1.1,
       "ros_points": 1.1,
       "distribution": {
         "p10": 0,
-        "p50": 0.99,
-        "p90": 2.32
+        "p50": 0.02,
+        "p90": 1.35
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 6,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -39297,9 +39297,9 @@
         "baseline_weight": 0.25
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -39962,16 +39962,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 2.92,
+      "projected_points": 2.37,
       "base_points": 3.24,
       "ros_points": 3.24,
       "distribution": {
         "p10": 0,
-        "p50": 2.92,
-        "p90": 6.08
+        "p50": 2.37,
+        "p90": 5.53
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.78,
+      "injury_status": "Questionable",
       "depth_chart_order": 4,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -39992,9 +39992,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -40229,16 +40229,16 @@
       "week": 16,
       "projection_scope": "weekly",
       "universe_source": "active_roster",
-      "projected_points": 1.97,
+      "projected_points": 0.04,
       "base_points": 2.18,
       "ros_points": 2.18,
       "distribution": {
         "p10": 0,
-        "p50": 1.97,
-        "p90": 5.49
+        "p50": 0.04,
+        "p90": 3.56
       },
-      "availability_probability": 0.96,
-      "injury_status": null,
+      "availability_probability": 0.02,
+      "injury_status": "Out",
       "depth_chart_order": 4,
       "roster_status": "ACT",
       "unavailable_reason": null,
@@ -40259,9 +40259,9 @@
         "baseline_weight": 0.125
       },
       "data_confidence": {
-        "score": 76,
-        "label": "MODERATE",
-        "feature_coverage": 67
+        "score": 80,
+        "label": "HIGH",
+        "feature_coverage": 83
       },
       "model_version": "weekly-role-context-v2",
       "evidence_cutoff": "before 2026 week 16"
@@ -41778,7 +41778,7 @@
       "availability_probability": 0.02,
       "injury_status": "Out",
       "depth_chart_order": 2,
-      "roster_status": "ACT",
+      "roster_status": "INA",
       "unavailable_reason": null,
       "bye": false,
       "opponent": "PHI",
@@ -42406,15 +42406,15 @@
     "universe": "active",
     "with_sleeper_id": 782,
     "on_bye": 2,
-    "unavailable": 252,
+    "unavailable": 269,
     "datasets": {
-      "weekly": 34904,
-      "snaps": 47530,
-      "opportunity": 10779,
-      "injuries": 11233,
+      "weekly": 35179,
+      "snaps": 47901,
+      "opportunity": 10797,
+      "injuries": 11273,
       "schedules": 557,
       "rosters": 86099,
-      "depth": 359331
+      "depth": 362395
     },
     "status": "publishable",
     "no_lookahead": true
